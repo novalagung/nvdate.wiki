@@ -72,3 +72,4 @@ Function Name | Result Type | Description
 `hour` | `NSInteger` | get current hour
 `minute` | `NSInteger` | get current minute
 `second` | `NSInteger` | get current second
+`timeZone` | `NSTimeZone` | get current timezone, by default it will return local timezone
